@@ -69,7 +69,7 @@ key: marijke
 </table>
 
 <p class="note">
-  Zin om samen met je geliefde, vriend(in) of wie je aan het hart ligt, samen een duo-massage te boeken ? Dit kan op maandag- en vrijdagnamiddag. Reserveer tijdig !
+  Zin om samen met je geliefde, vriend(in) of wie je aan het hart ligt, samen een duo-massage te boeken ? Dit kan op maandag- en vrijdagnamiddag. Reserveer TIJDIG !
 </p>
 </section>
 
