@@ -39,7 +39,7 @@ permalink: /arrangement/
 
 **Wat?**  
 
-Een exclusief wellnessarrangement voor twee personen.
+Exclusieve Wellness Accomodatie voor twee personen.
 
 **Wanneer?**  
 
