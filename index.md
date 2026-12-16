@@ -55,7 +55,7 @@ Gelegen in Zottegem, een ideale startplaats voor wandel- en fietstochten in de s
 - **2 Overnachtingen:** Geniet van twee rustgevende nachten in onze comfortabele accommodatie.
 - **Relaxeerde massage (i.s.m. zelfst.therapeuten):** Laat je verwennen met een ontspannende lichaamsmassage van 1 uur voor beide gasten.
 - **Sauna & Meer:** Maak gedurende 3 uur gebruik van onze luxe sauna, stoombad en/of whirlpool.
-- **Ontbijt:** De keuze is aan jou! Bestel een heerlijk ontbijt bij ons of regel het zelf.
+- **Ontbijt:** De keuze is aan jou! Bestel een heerlijk ontbijt bij onze OntbijtPartners of regel het zelf.
 - **Linnen & Handdoeken:** Een pakket met fris beddengoed en zachte handdoeken ligt voor je klaar.
 - **Veilige Fietsenparking:** Neem je fiets mee? We bieden een veilige fietsenparking aan zodat je met een gerust hart kunt genieten van je verblijf.
 
