@@ -69,6 +69,9 @@ Rustig gelegen in Zottegem, op 20 autominuten van Gent en Oudenaarde.
     <td class="align-left">per nacht</td>
     <td class="align-right">125€</td>
   </tr>
+  <tr>
+    <td>Vanaf 5 dagen prijs op aanvraag</td>
+  </tr>
 </table>
 
 <p>Reservatie telefonisch via <a href="tel:+32 468 45 67 21">0468 45 67 21</a>
