@@ -52,11 +52,10 @@ Rustig gelegen in Zottegem, op 20 autominuten van Gent en Oudenaarde.
 ---
 
 - **Linnen & Handdoeken:** Een pakket met fris beddengoed en zachte handdoeken ligt voor je klaar.
-- **Veilige Fietsenparking:** Neem je fiets mee? We bieden een veilige fietsenparking aan zodat je met een gerust hart kunt genieten van je verblijf.
 - **Gratis parkeergelegenheid:** Gratis uw auto parkeren op eigen terrein.
 - **Veilige Fietsenparking:** Neem je je (elektrische) fiets mee? We bieden een veilige fietsenparking aan zodat je met een gerust hart kunt genieten van je verblijf.
 - **Goede gratis WiFi-verbinding** 
-- **Optimaal te gebruiken als kantoorruimte/overlegruimte en/of telewerken** .
+- **Optimaal te gebruiken als kantoorruimte/overlegruimte**  en/of telewerken.
 - **Eigen afsluitbaar tuintje:** met terras.
 
 ---
@@ -70,7 +69,7 @@ Rustig gelegen in Zottegem, op 20 autominuten van Gent en Oudenaarde.
     <td class="align-right">125€</td>
   </tr>
   <tr>
-    <td>Vanaf 5 dagen prijs op aanvraag</td>
+    <td><b>Vanaf 5 dagen prijs op aanvraag<b></td>
   </tr>
 </table>
 
