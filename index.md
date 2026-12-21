@@ -59,8 +59,9 @@ Gelegen in Zottegem, een ideale startplaats voor wandel- en fietstochten in de s
 - **Linnen & Handdoeken:** Een pakket met fris beddengoed en zachte handdoeken ligt voor je klaar.
 - **Gratis parkeergelegenheid:** Gratis uw auto parkeren op eigen terrein.
 - **Veilige Fietsenparking:** Neem je je (elektrische) fiets mee? We bieden een veilige fietsenparking aan zodat je met een gerust hart kunt genieten van je verblijf.
-- **Goede gratis WiFi-verbinding** 
-- **Eigen afsluitbaar tuintje:** met terras.
+- **Goede gratis WiFi-verbinding**- **Gratis parkeergelegenheid:** Gratis uw auto parkeren op eigen terrein.
+- **Eigen afsluitbaar tuintje** met terras
+
 ---
 
 Laat jezelf en een geliefde onderdompelen in pure luxe en ontspanning. Dit wellnessarrangement in Zottegem biedt alles wat je nodig hebt voor een onvergetelijk weekend. Reserveer nu en beleef de magie van de Vlaamse Ardennen! 🍃🌿🌷
