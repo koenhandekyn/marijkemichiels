@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Verhuring met Wellness accomodatie in Zottegem
+title: Verhuring accomodatie zonder met Wellness voor minimum 2 nachten
 permalink: /arrangement/
 ---
 
@@ -39,36 +39,34 @@ permalink: /arrangement/
 
 **Wat?**  
 
-Exclusieve Wellness Accomodatie voor twee personen.
+Accomodatie voor max. twee personen.
 
 **Wanneer?**  
 
-Van vrijdag 16u tot zondag 15u.
+Volgens beschikbaarheid
 
 **Locatie?**  
 
-Gelegen in Zottegem, een ideale startplaats voor wandel- en fietstochten in de schilderachtige Vlaamse Ardennen.
+Rustig gelegen in Zottegem, op 20 autominuten van Gent en Oudenaarde.
 
 ---
 
-**Dit arrangement omvat:**
-- **2 Overnachtingen:** Geniet van twee rustgevende nachten in onze comfortabele accommodatie.
-- **Relaxeerde massage (i.s.m. zelfst.therapeuten):** Laat je verwennen met een ontspannende lichaamsmassage van 1 uur voor beide gasten.
-- **Sauna & Meer:** Maak gedurende 3 uur gebruik van onze luxe sauna, stoombad en/of whirlpool.
-- **Ontbijt:** De keuze is aan jou! Bestel een heerlijk ontbijt bij onze OntbijtPartners of regel het zelf.
 - **Linnen & Handdoeken:** Een pakket met fris beddengoed en zachte handdoeken ligt voor je klaar.
 - **Veilige Fietsenparking:** Neem je fiets mee? We bieden een veilige fietsenparking aan zodat je met een gerust hart kunt genieten van je verblijf.
-
-
+- **Gratis parkeergelegenheid:** Gratis uw auto parkeren op eigen terrein.
+- **Veilige Fietsenparking:** Neem je je (elektrische) fiets mee? We bieden een veilige fietsenparking aan zodat je met een gerust hart kunt genieten van je verblijf.
+- **Goede gratis WiFi-verbinding** 
+- **Optimaal te gebruiken als kantoorruimte/overlegruimte en/of telewerken**
+- **Eigen afsluitbaar tuintje:** met terras.
 ---
 
-Laat jezelf en een geliefde onderdompelen in pure luxe en ontspanning. Dit wellnessarrangement in Zottegem biedt alles wat je nodig hebt voor een onvergetelijk weekend. Reserveer nu en beleef de magie van de Vlaamse Ardennen! 🍃🌿🌷
+
 
 <table>
   <tr>
-    <td>Pakketprijs</td>
-    <td class="align-left">2p</td>
-    <td class="align-right">525€</td>
+    <td>Prijs</td>
+    <td class="align-left">per nacht</td>
+    <td class="align-right">125€</td>
   </tr>
 </table>
 
