@@ -69,7 +69,7 @@ Rustig gelegen in Zottegem, op 20 autominuten van Gent en Oudenaarde.
     <td class="align-right">125€</td>
   </tr>
   <tr>
-    <td>Vanaf 5 dagen prijs op aanvraag.</td>
+    <td><b>Vanaf 5 dagen prijs op aanvraag.</b></td>
   </tr>
 </table>
 
